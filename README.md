@@ -3,6 +3,13 @@
   <!-- Header Wave -->
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:6a11cb,50:2575fc,100:00c6ff&height=150&section=header&text=Josiah%20Danielle%20Gallenero&fontSize=34&fontColor=ffffff&fontAlignY=38&animation=fadeIn" width="100%" alt="Josiah Danielle Gallenero" />
 
+  <!-- Animated Typing Subtitle -->
+  <a href="https://josiahh.vercel.app">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=500&lines=Full-Stack+Developer;Web%2C+Mobile+%26+Desktop+Apps;Next.js+%E2%80%A2+Laravel+%E2%80%A2+Rust" alt="Typing SVG" />
+  </a>
+
+  <br/>
+
   [![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://josiahh.vercel.app)
   [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/josiahdev1)
   [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/josiah-danielle-gallenero-750966290/)
