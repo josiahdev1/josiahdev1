@@ -161,8 +161,8 @@
 
   <br/><br/>
 
-  <a href="https://github.com/anyasauce">
-    <img src="https://streak-stats.demolab.com?user=anyasauce&theme=tokyonight&hide_border=true&background=0d1117&ring=38bdf8&fire=38bdf8&currStreakLabel=38bdf8" alt="GitHub Streak Stats" />
+  <a href="https://github.com/josiahdev1">
+    <img src="https://streak-stats.demolab.com?user=josiahdev1&theme=tokyonight&hide_border=true&background=0d1117&ring=38bdf8&fire=38bdf8&currStreakLabel=38bdf8" alt="GitHub Streak Stats" />
   </a>
 
 </div>
