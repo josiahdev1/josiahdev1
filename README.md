@@ -6,6 +6,7 @@
   [![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://josiahh.vercel.app)
   [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/josiahdev1)
   [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/josiah-danielle-gallenero-750966290/)
+  [![Facebook](https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/josiahqt1)
   [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:josiahdanielle09gallenero@gmail.com)
 
   <br/><br/>
@@ -15,6 +16,8 @@
     <a href="https://wakatime.com/@af79a0b7-2a04-4c1a-927b-e2e975f55ce4">
       <img src="https://wakatime.com/badge/user/af79a0b7-2a04-4c1a-927b-e2e975f55ce4.svg" alt="Total time coded since Jul 9 2024" style="height: 24px;" />
     </a>
+    &nbsp;
+    <img src="https://api.visitorbadge.io/api/visitors?path=anyasauce%2Fanyasauce&label=Profile%20Views&countColor=%23263759" alt="Profile Views" />
   </p>
 
 </div>
@@ -181,21 +184,7 @@
 
 ---
 
-## Let's Connect
-
 <div align="center">
-
-  [![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://josiahh.vercel.app)
-  [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/josiahdev1)
-  [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/josiah-danielle-gallenero-750966290/)
-  [![Facebook](https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/josiahqt1)
-  [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:josiahdanielle09gallenero@gmail.com)
-
-  <br/><br/>
-
-  <img src="https://api.visitorbadge.io/api/visitors?path=josiahdev1%2Fjosiahdev1&label=Profile%20Views&countColor=%23263759" alt="Profile Views" />
-
-  <br/><br/>
 
   <sub>Outside of code: motorcycling, cycling, and photography.</sub>
 
