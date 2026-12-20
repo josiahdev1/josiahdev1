@@ -177,6 +177,27 @@
 
 ---
 
+## Live Deployments
+
+<div align="center">
+
+  <a href="https://josiahh.vercel.app">
+    <img src="https://deploy-badge.vercel.app/?url=https://josiahh.vercel.app&name=Portfolio&style=for-the-badge" alt="Portfolio Deploy Status" />
+  </a>
+  <a href="https://flexspace-iloilo.vercel.app">
+    <img src="https://deploy-badge.vercel.app/?url=https://flexspace-iloilo.vercel.app&name=FlexSpace&style=for-the-badge" alt="FlexSpace Deploy Status" />
+  </a>
+  <a href="https://gastrack-ph-xi.vercel.app">
+    <img src="https://deploy-badge.vercel.app/?url=https://gastrack-ph-xi.vercel.app&name=GasTrack_PH&style=for-the-badge" alt="GasTrack PH Deploy Status" />
+  </a>
+  <a href="https://paybridge-ph.vercel.app">
+    <img src="https://deploy-badge.vercel.app/?url=https://paybridge-ph.vercel.app&name=PayBridge&style=for-the-badge" alt="PayBridge Deploy Status" />
+  </a>
+
+</div>
+
+---
+
 ## Achievements
 
 | Achievement | Year | Impact |
