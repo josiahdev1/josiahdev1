@@ -32,7 +32,7 @@
   </tr>
   <tr>
     <td><img src="https://api.iconify.design/lucide/trophy.svg?color=%2338bdf8" width="16" height="16" alt="Award"/></td>
-    <td><strong>CITEWEEK Hackathon 2025 Champion</strong> — Led a team of 5 developers</td>
+    <td><strong>Back-to-Back CITEWEEK Hackathon Champion (2025 &amp; 2026)</strong> — Led team builds under pressure</td>
   </tr>
   <tr>
     <td><img src="https://api.iconify.design/lucide/terminal.svg?color=%2338bdf8" width="16" height="16" alt="Experience"/></td>
@@ -44,11 +44,11 @@
   </tr>
   <tr>
     <td><img src="https://api.iconify.design/lucide/monitor.svg?color=%2338bdf8" width="16" height="16" alt="Desktop"/></td>
-    <td>Desktop apps with <strong>Rust</strong> & <strong>Tauri</strong></td>
+    <td>Desktop apps with <strong>Rust</strong> &amp; <strong>Tauri</strong></td>
   </tr>
   <tr>
     <td><img src="https://api.iconify.design/lucide/book-open.svg?color=%2338bdf8" width="16" height="16" alt="Learning"/></td>
-    <td>Currently learning <strong>Laravel Go</strong> & <strong>Laravel Rust</strong></td>
+    <td>Currently learning <strong>Laravel Go</strong> &amp; <strong>Laravel Rust</strong></td>
   </tr>
 </table>
 
@@ -127,7 +127,7 @@
     </td>
   </tr>
   <tr>
-    <td><strong>DevOps & Tools</strong></td>
+    <td><strong>DevOps &amp; Tools</strong></td>
     <td>
       <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
       <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker"/>
@@ -153,15 +153,17 @@
 
 <div align="center">
 
-  <img src="https://img.shields.io/badge/Repositories-84-blue?style=for-the-badge&logo=github" alt="Repositories" />
+  <!-- Update the Repositories count to include both public + private repos -->
+  <img src="https://img.shields.io/badge/Total_Repositories_(Public_%2B_Private)-84-blue?style=for-the-badge&logo=github" alt="Total Repositories" />
   <img src="https://img.shields.io/badge/Stars-3-yellow?style=for-the-badge&logo=github" alt="Stars" />
   <img src="https://img.shields.io/badge/Followers-11-brightgreen?style=for-the-badge&logo=github" alt="Followers" />
   <img src="https://img.shields.io/badge/Following-12-informational?style=for-the-badge&logo=github" alt="Following" />
 
   <br/><br/>
 
-  <!-- Contribution Graph -->
-  <img src="https://ghchart.rshah.org/38bdf8/anyasauce" alt="GitHub Contribution Graph" />
+  <a href="https://github.com/anyasauce">
+    <img src="https://streak-stats.demolab.com?user=anyasauce&theme=tokyonight&hide_border=true&background=0d1117&ring=38bdf8&fire=38bdf8&currStreakLabel=38bdf8" alt="GitHub Streak Stats" />
+  </a>
 
 </div>
 
@@ -171,31 +173,11 @@
 
 | Achievement | Year | Impact |
 | :--- | :---: | :--- |
+| **CITEWEEK Hackathon Champion** | 2026 | Back-to-back champion with DugtongOJT |
 | **CITEWEEK Hackathon Champion** | 2025 | Led 5 developers to build a full-stack solution with no internet access |
 | **Iloilo Startup Hackathon** | 2025 | Team Leader & Full Stack Developer |
 | **Dean's Lister** | 2023–2024 | Academic Excellence Recognition |
 | **UIPC Summer Bootcamp Mentor** | 2025 | Mentored 30+ students in frontend development |
-
----
-
-## Featured Projects
-
-<table>
-  <tr>
-    <td width="33%" valign="top">
-      <h3>Nexus POS & Inventory</h3>
-      <p>POS system with real-time stock sync, multi-branch tracking, and sales analytics.</p>
-    </td>
-    <td width="33%" valign="top">
-      <h3>Donezo Piggery Management</h3>
-      <p>Agricultural ERP tracking livestock growth, cage logistics, and medical records.</p>
-    </td>
-    <td width="33%" valign="top">
-      <h3>FlexSpace Iloilo</h3>
-      <p>Workspace discovery and booking platform for coworking hubs in Iloilo.</p>
-    </td>
-  </tr>
-</table>
 
 ---
 
