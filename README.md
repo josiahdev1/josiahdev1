@@ -4,7 +4,7 @@
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:6a11cb,50:2575fc,100:00c6ff&height=150&section=header&text=Josiah%20Danielle%20Gallenero&fontSize=34&fontColor=ffffff&fontAlignY=38&animation=fadeIn" width="100%" alt="Josiah Danielle Gallenero" />
 
   [![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://josiahh.vercel.app)
-  [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/anyasauce)
+  [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/josiahdev1)
   [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/josiah-danielle-gallenero-750966290/)
   [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:josiahdanielle09gallenero@gmail.com)
 
@@ -153,8 +153,8 @@
 
 <div align="center">
 
-  <!-- Update the Repositories count to include both public + private repos -->
-  <img src="https://img.shields.io/badge/Total_Repositories_(Public_%2B_Private)-84-blue?style=for-the-badge&logo=github" alt="Total Repositories" />
+  <!-- Update these static counts whenever your profile numbers change -->
+  <img src="https://img.shields.io/badge/Total_Repositories_(Public_%2B_Private)-104-blue?style=for-the-badge&logo=github" alt="Total Repositories" />
   <img src="https://img.shields.io/badge/Stars-3-yellow?style=for-the-badge&logo=github" alt="Stars" />
   <img src="https://img.shields.io/badge/Followers-11-brightgreen?style=for-the-badge&logo=github" alt="Followers" />
   <img src="https://img.shields.io/badge/Following-12-informational?style=for-the-badge&logo=github" alt="Following" />
@@ -186,14 +186,14 @@
 <div align="center">
 
   [![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://josiahh.vercel.app)
-  [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/anyasauce)
+  [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/josiahdev1)
   [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/josiah-danielle-gallenero-750966290/)
   [![Facebook](https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/josiahqt1)
   [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:josiahdanielle09gallenero@gmail.com)
 
   <br/><br/>
 
-  <img src="https://api.visitorbadge.io/api/visitors?path=anyasauce%2Fanyasauce&label=Profile%20Views&countColor=%23263759" alt="Profile Views" />
+  <img src="https://api.visitorbadge.io/api/visitors?path=josiahdev1%2Fjosiahdev1&label=Profile%20Views&countColor=%23263759" alt="Profile Views" />
 
   <br/><br/>
 
