@@ -8,9 +8,7 @@
   [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/josiah-danielle-gallenero-750966290/)
   [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:josiahdanielle09gallenero@gmail.com)
 
-  ### *"Building functional and fast solutions, one line of code at a time."*
-
-  <br/>
+  <br/><br/>
 
   <p align="center">
     <strong>Total time coded since Jul 9 2024</strong><br/>
@@ -25,15 +23,34 @@
 
 ## About Me
 
-Hey there! I'm **Josiah Danielle Gallenero**, a passionate **Full-Stack Developer** based in Iloilo City, Philippines. I specialize in building secure, scalable, and high-performance applications with a focus on clean UI/UX and robust backend architecture.
+**Josiah Danielle Gallenero** — Full-Stack Developer based in Iloilo City, Philippines. Focused on web, mobile, and desktop systems with clean UI/UX and solid backend architecture.
 
-- <img src="https://img.icons8.com/color/20/graduation-cap.png" width="16" height="16" alt="graduation"/> **BS Information Technology** student at PHINMA University of Iloilo
-- <img src="https://img.icons8.com/color/20/trophy.png" width="16" height="16" alt="trophy"/> **CITEWEEK Hackathon 2025 Champion** — Led a team of 5 developers
-- <img src="https://img.icons8.com/color/20/code.png" width="16" height="16" alt="code"/> **3+ years** of coding experience
-- <img src="https://img.icons8.com/color/20/react-native.png" width="16" height="16" alt="react"/> Currently mastering React.js, Next.js, and Laravel
-- <img src="https://img.icons8.com/color/20/laptop.png" width="16" height="16" alt="desktop"/> Building cross-platform desktop apps with **Rust** & **Tauri**
-- <img src="https://img.icons8.com/color/20/book.png" width="16" height="16" alt="learning"/> Currently learning **Laravel Go** & **Laravel Rust**
-- <img src="https://img.icons8.com/color/20/coffee.png" width="16" height="16" alt="coffee"/> Coffee-powered developer
+<table>
+  <tr>
+    <td width="30"><img src="https://api.iconify.design/lucide/graduation-cap.svg?color=%2338bdf8" width="16" height="16" alt="Education"/></td>
+    <td><strong>BS Information Technology</strong> — PHINMA University of Iloilo</td>
+  </tr>
+  <tr>
+    <td><img src="https://api.iconify.design/lucide/trophy.svg?color=%2338bdf8" width="16" height="16" alt="Award"/></td>
+    <td><strong>CITEWEEK Hackathon 2025 Champion</strong> — Led a team of 5 developers</td>
+  </tr>
+  <tr>
+    <td><img src="https://api.iconify.design/lucide/terminal.svg?color=%2338bdf8" width="16" height="16" alt="Experience"/></td>
+    <td><strong>3+ years</strong> building full-stack web applications</td>
+  </tr>
+  <tr>
+    <td><img src="https://api.iconify.design/lucide/layers.svg?color=%2338bdf8" width="16" height="16" alt="Stack"/></td>
+    <td>Primary stack: <strong>React.js</strong>, <strong>Next.js</strong>, <strong>Laravel</strong>, and <strong>TypeScript</strong></td>
+  </tr>
+  <tr>
+    <td><img src="https://api.iconify.design/lucide/monitor.svg?color=%2338bdf8" width="16" height="16" alt="Desktop"/></td>
+    <td>Desktop apps with <strong>Rust</strong> & <strong>Tauri</strong></td>
+  </tr>
+  <tr>
+    <td><img src="https://api.iconify.design/lucide/book-open.svg?color=%2338bdf8" width="16" height="16" alt="Learning"/></td>
+    <td>Currently learning <strong>Laravel Go</strong> & <strong>Laravel Rust</strong></td>
+  </tr>
+</table>
 
 ---
 
@@ -152,16 +169,12 @@ Hey there! I'm **Josiah Danielle Gallenero**, a passionate **Full-Stack Develope
 
 ## Achievements
 
-<div align="center">
-
-  | Achievement | Year | Impact |
-  | :--- | :---: | :--- |
-  | **CITEWEEK Hackathon Champion** | 2025 | Led 5 developers to build a full-stack solution with NO internet access |
-  | **Iloilo Startup Hackathon** | 2025 | Team Leader & Full Stack Developer |
-  | **Dean's Lister** | 2023–2024 | Academic Excellence Recognition |
-  | **UIPC Summer Bootcamp Mentor** | 2025 | Mentored 30+ students in frontend development |
-
-</div>
+| Achievement | Year | Impact |
+| :--- | :---: | :--- |
+| **CITEWEEK Hackathon Champion** | 2025 | Led 5 developers to build a full-stack solution with no internet access |
+| **Iloilo Startup Hackathon** | 2025 | Team Leader & Full Stack Developer |
+| **Dean's Lister** | 2023–2024 | Academic Excellence Recognition |
+| **UIPC Summer Bootcamp Mentor** | 2025 | Mentored 30+ students in frontend development |
 
 ---
 
@@ -171,7 +184,7 @@ Hey there! I'm **Josiah Danielle Gallenero**, a passionate **Full-Stack Develope
   <tr>
     <td width="33%" valign="top">
       <h3>Nexus POS & Inventory</h3>
-      <p>High-performance POS with real-time stock sync, multi-branch tracking, and comprehensive sales analytics.</p>
+      <p>POS system with real-time stock sync, multi-branch tracking, and sales analytics.</p>
     </td>
     <td width="33%" valign="top">
       <h3>Donezo Piggery Management</h3>
@@ -179,7 +192,7 @@ Hey there! I'm **Josiah Danielle Gallenero**, a passionate **Full-Stack Develope
     </td>
     <td width="33%" valign="top">
       <h3>FlexSpace Iloilo</h3>
-      <p>Workspace discovery platform with live GPS tracking for co-working hubs.</p>
+      <p>Workspace discovery and booking platform for coworking hubs in Iloilo.</p>
     </td>
   </tr>
 </table>
@@ -196,26 +209,13 @@ Hey there! I'm **Josiah Danielle Gallenero**, a passionate **Full-Stack Develope
   [![Facebook](https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/josiahqt1)
   [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:josiahdanielle09gallenero@gmail.com)
 
-</div>
-
----
-
-<div align="center">
-
-  ### Fun Fact
-  > I'm a coffee-powered developer who loves motorcycling, cycling, photography, and exploring new technologies!
-
-  <br/>
-
-  <img src="https://img.icons8.com/color/20/star--v1.png" width="16" height="16" alt="star"/> **If you like what you see, feel free to star this repo!**
-
-  <br/>
+  <br/><br/>
 
   <img src="https://api.visitorbadge.io/api/visitors?path=anyasauce%2Fanyasauce&label=Profile%20Views&countColor=%23263759" alt="Profile Views" />
 
   <br/><br/>
 
-  **Built with** <img src="https://img.icons8.com/color/20/like--v1.png" width="14" height="14" alt="heart"/> **by [Josiah Danielle Gallenero](https://github.com/anyasauce)**
+  <sub>Outside of code: motorcycling, cycling, and photography.</sub>
 
   <!-- Footer Wave -->
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:6a11cb,50:2575fc,100:00c6ff&height=90&section=footer" width="100%" alt="Footer Wave" />
