@@ -1,9 +1,9 @@
 <div align="center">
 
   <!-- Header Wave -->
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:6a11cb,50:2575fc,100:00c6ff&height=150&section=header&text=Josiah%20Danielle%20Gallenero%20%F0%9F%91%8B&fontSize=34&fontColor=ffffff&fontAlignY=38&animation=fadeIn" width="100%" alt="Josiah Danielle Gallenero" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:6a11cb,50:2575fc,100:00c6ff&height=150&section=header&text=Josiah%20Danielle%20Gallenero&fontSize=34&fontColor=ffffff&fontAlignY=38&animation=fadeIn" width="100%" alt="Josiah Danielle Gallenero" />
 
-  [![Portfolio](https://img.shields.io/badge/🚀_Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://josiahh.vercel.app)
+  [![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://josiahh.vercel.app)
   [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/anyasauce)
   [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/josiah-danielle-gallenero-750966290/)
   [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:josiahdanielle09gallenero@gmail.com)
@@ -31,6 +31,8 @@ Hey there! I'm **Josiah Danielle Gallenero**, a passionate **Full-Stack Develope
 - <img src="https://img.icons8.com/color/20/trophy.png" width="16" height="16" alt="trophy"/> **CITEWEEK Hackathon 2025 Champion** — Led a team of 5 developers
 - <img src="https://img.icons8.com/color/20/code.png" width="16" height="16" alt="code"/> **3+ years** of coding experience
 - <img src="https://img.icons8.com/color/20/react-native.png" width="16" height="16" alt="react"/> Currently mastering React.js, Next.js, and Laravel
+- <img src="https://img.icons8.com/color/20/laptop.png" width="16" height="16" alt="desktop"/> Building cross-platform desktop apps with **Rust** & **Tauri**
+- <img src="https://img.icons8.com/color/20/book.png" width="16" height="16" alt="learning"/> Currently learning **Laravel Go** & **Laravel Rust**
 - <img src="https://img.icons8.com/color/20/coffee.png" width="16" height="16" alt="coffee"/> Coffee-powered developer
 
 ---
@@ -82,6 +84,20 @@ Hey there! I'm **Josiah Danielle Gallenero**, a passionate **Full-Stack Develope
       <img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white" alt="Express.js"/>
       <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
       <img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white" alt="Flask"/>
+    </td>
+  </tr>
+  <tr>
+    <td><strong>Desktop Apps</strong></td>
+    <td>
+      <img src="https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white" alt="Rust"/>
+      <img src="https://img.shields.io/badge/Tauri-24C8DB?style=for-the-badge&logo=tauri&logoColor=black" alt="Tauri"/>
+    </td>
+  </tr>
+  <tr>
+    <td><strong>Currently Learning</strong></td>
+    <td>
+      <img src="https://img.shields.io/badge/Laravel_Go-00ADD8?style=for-the-badge&logo=go&logoColor=white" alt="Laravel Go"/>
+      <img src="https://img.shields.io/badge/Laravel_Rust-DEA584?style=for-the-badge&logo=rust&logoColor=black" alt="Laravel Rust"/>
     </td>
   </tr>
   <tr>
@@ -191,7 +207,7 @@ Hey there! I'm **Josiah Danielle Gallenero**, a passionate **Full-Stack Develope
 
   <br/>
 
-  ⭐ **If you like what you see, feel free to star this repo!**
+  <img src="https://img.icons8.com/color/20/star--v1.png" width="16" height="16" alt="star"/> **If you like what you see, feel free to star this repo!**
 
   <br/>
 
@@ -199,7 +215,7 @@ Hey there! I'm **Josiah Danielle Gallenero**, a passionate **Full-Stack Develope
 
   <br/><br/>
 
-  **Built with ❤️ by [Josiah Danielle Gallenero](https://github.com/anyasauce)**
+  **Built with** <img src="https://img.icons8.com/color/20/like--v1.png" width="14" height="14" alt="heart"/> **by [Josiah Danielle Gallenero](https://github.com/anyasauce)**
 
   <!-- Footer Wave -->
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:6a11cb,50:2575fc,100:00c6ff&height=90&section=footer" width="100%" alt="Footer Wave" />
