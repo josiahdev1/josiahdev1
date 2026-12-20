@@ -13,11 +13,9 @@
 
   <p align="center">
     <strong>Total time coded since Jul 9 2024</strong><br/>
-    <a href="https://wakatime.com/@af79a0b7-2a04-4c1a-927b-e2e975f55ce4">
-      <img src="https://wakatime.com/badge/user/af79a0b7-2a04-4c1a-927b-e2e975f55ce4.svg" alt="Total time coded since Jul 9 2024" style="height: 24px;" />
-    </a>
+    <a href="https://wakatime.com/@af79a0b7-2a04-4c1a-927b-e2e975f55ce4"><img src="https://wakatime.com/badge/user/af79a0b7-2a04-4c1a-927b-e2e975f55ce4.svg" alt="Total time coded since Jul 9 2024" height="24" /></a>
     &nbsp;
-    <img src="https://komarev.com/ghpvc/?username=josiahdev1&label=PROFILE+VIEWS&color=263759&style=flat-square&base=175" alt="Profile Views" />
+    <img src="https://komarev.com/ghpvc/?username=josiahdev1&label=PROFILE+VIEWS&color=263759&style=flat&base=175" alt="Profile Views" height="24" />
   </p>
 
 </div>
