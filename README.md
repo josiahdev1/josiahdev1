@@ -25,6 +25,8 @@
     <img src="https://komarev.com/ghpvc/?username=josiahdev1&label=PROFILE+VIEWS&color=263759&style=flat&base=175" alt="Profile Views" height="24" />
   </p>
 
+  [![committers.top badge](https://user-badge.committers.top/philippines/josiahdev1.svg)](https://user-badge.committers.top/philippines/josiahdev1)
+
 </div>
 
 ---
